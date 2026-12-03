@@ -140,7 +140,7 @@ function ClientDashboard({ session, context }: { session: Session; context: Memb
   }
   async function signOut() { await getSupabaseClient().auth.signOut(); location.assign(portalUrl('login')) }
   return <PortalShell><div className="portal-dashboard">
-    <section className="portal-card portal-welcome"><p className="eyebrow">Client Dashboard</p><h1>Welcome, {context.displayName ?? session.user.email}</h1><p>Your pathway entry assessments and Academy curriculum are available according to your membership access.</p><div className="portal-actions"><a className="primary-button" href={portalUrl('academy')}>Open Academy</a>{context.role === 'admin' && <a className="primary-button" href={portalUrl('admin')}>Manage clients</a>}<button className="secondary-button" onClick={signOut}>Sign out</button></div></section>
+    <section className="portal-card portal-welcome"><p className="eyebrow">Client Dashboard</p><h1>Welcome, {context.displayName ?? session.user.email}</h1><p>Your pathway entry assessments and Refine &amp; Rise curriculum are available according to your membership access.</p><div className="portal-actions"><a className="primary-button" href={portalUrl('academy')}>Open Refine &amp; Rise</a>{context.role === 'admin' && <a className="primary-button" href={portalUrl('admin')}>Manage clients</a>}<button className="secondary-button" onClick={signOut}>Sign out</button></div></section>
     <section className="portal-card"><h2>Access status</h2>{context.tier ? <p><strong>{context.tier}</strong> tier · {context.status}</p> : <p>No coaching tier is currently assigned. Contact your coach for access.</p>}</section>
     <section className="portal-grid">{pathways.map((pathway) => { const unlocked = hasTierAccess(context.tier, context.status, pathway.tier); return <article className={`portal-card pathway-access ${unlocked ? 'unlocked' : 'locked'}`} key={pathway.tier}><span>{unlocked ? 'Available' : 'Locked'}</span><h2>{pathway.title}</h2><p>{pathway.description}</p>{!unlocked && <small>Requires the {pathway.tier} tier or higher.</small>}</article> })}</section>
     <section className="portal-card assessment-library">
@@ -180,9 +180,9 @@ function ClientDashboard({ session, context }: { session: Session; context: Memb
       </div>
     </section>
     <section className="portal-card curriculum-library">
-      <p className="eyebrow">Academy curriculum</p>
+      <p className="eyebrow">Refine &amp; Rise curriculum</p>
       <h2>Individual and Relationship production roadmap</h2>
-      <p>Use these complete domain outlines to build the course in whatever number of video parts each topic needs. Higher tiers inherit the curriculum below them.</p>
+      <p>Use these complete domain outlines to build the program in whatever number of video parts each topic needs. Higher tiers inherit the curriculum below them.</p>
       <p className="curriculum-source-note"><strong>Book-source note:</strong> the manuscript is not connected to the portal yet. “Book pull” items identify passages to locate and adapt after the manuscript or table of contents is added.</p>
       <div className="curriculum-outline-grid">
         {(['individual', 'relationship'] as const).map((requiredTier) => {

@@ -904,10 +904,19 @@ html {
   max-width: 980px;
 }
 
-.membership-intro h2 + h2 {
+.membership-intro .program-subheading {
   margin-top: 0;
   color: #fff;
   font-size: clamp(1.35rem, 3vw, 2.2rem);
+  font-weight: 800;
+}
+
+.membership-intro .program-tagline {
+  font-weight: 700;
+}
+
+.membership-intro .primary-button {
+  margin-top: 16px;
 }
 
 .academy-lock {
@@ -919,6 +928,7 @@ html {
 }
 
 .membership-paths {
+  scroll-margin-top: 120px;
   display: grid;
   gap: 48px;
   width: min(1120px, 100%);

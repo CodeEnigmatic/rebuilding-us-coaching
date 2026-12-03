@@ -2,7 +2,7 @@ import { useState } from 'react'
 import hero from './assets/austellarlife.jpg'
 import identityImage from './assets/austellar-identity.jpg'
 import individualImage from './assets/austellar.individual.jpg'
-import relationshipImage from './assets/austellar.relationship.jpg'
+import relationshipImage from './assets/rebuilding-us-couples-coaching.jpeg'
 import communityImage from './assets/Austellarcommunity.jpeg'
 import siteBG from './assets/aulogo.jpg'
 import bookCover from './assets/book-cover.jpeg'
@@ -42,26 +42,19 @@ const merchProducts: MerchProduct[] = [
 
 const shirtSizes = ['S', 'M', 'L', 'XL', '2XL']
 
-const academyProgram = {
-  brand: 'AU-STELLAR LIFE Academy',
-  tagline: 'The Pursuit of Human Excellence',
-  slogan: 'Refine. Strive. Live. Thrive.',
-  promise: 'Tier-based training for refining the individual, strengthening relationships, and building communities that protect, serve, and endure.',
-}
-
 const trainingTiers = [
   {
     id: 'individual-membership',
     level: 'Tier 1',
     name: 'Individual',
-    access: ['AU-STELLAR Individual'],
+    access: ['AU-STELLAR INDIVIDUAL™'],
     description: 'Refine yourself through identity, mindset, discipline, emotional intelligence, purpose, and personal leadership.',
   },
   {
     id: 'relationship-membership',
     level: 'Tier 2',
     name: 'Relationship',
-    access: ['Everything in Tier 1', 'AU-STELLAR Relationship'],
+    access: ['Everything in Tier 1', 'AU-STELLAR RELATIONSHIP™'],
     description: 'Build communication, trust, connection, respect, growth, and lasting commitment.',
   },
   {
@@ -83,7 +76,7 @@ const navItems = [
   { label: 'Book', href: '#book' },
   { label: 'Watch', href: '#youtube' },
   { label: 'Contact', href: '#contact' },
-  { label: 'Join Academy', href: '#membership' },
+  { label: 'Refine & Rise', href: '#membership' },
   { label: 'Client Portal', href: '/?portal=login' },
 ]
 
@@ -154,7 +147,7 @@ export function App() {
               create families, organizations, and communities that protect, serve, and endure.
             </p>
             <p>
-              The Academy brings psychology, philosophy, science, leadership, relationships, and purpose
+              Refine &amp; Rise brings psychology, philosophy, science, leadership, relationships, and purpose
               together into one practical path—the pursuit of human excellence for ourselves, for one
               another, and for the world we leave behind.
             </p>
@@ -203,7 +196,7 @@ export function App() {
               excellence by choosing to build rather than destroy; and recognize that our daily experiences,
               choices, and relationships shape the course of our lives.
             </p>
-            <p className="motto">{academyProgram.slogan}</p>
+            <p className="motto">Refine. Strive. Live. Thrive.</p>
           </div>
         </section>
 
@@ -285,7 +278,7 @@ export function App() {
                 RELATIONSHIP™.
               </p>
               <p>
-                The book and project support the Academy curriculum through communication, emotional control,
+                The book and project support the Refine &amp; Rise curriculum through communication, emotional control,
                 trust, conflict, intimacy, and pattern awareness.
               </p>
               <a
@@ -298,7 +291,7 @@ export function App() {
               </a>
             </div>
             <div className="book-image">
-              {/* TODO: Replace or redesign this cover image when the AU-STELLAR LIFE Academy edition is ready. */}
+              {/* TODO: Replace or redesign this cover image when the Refine & Rise edition is ready. */}
               <img src={bookCover} alt="Rebuilding Us book cover" />
             </div>
           </div>
@@ -336,7 +329,7 @@ export function App() {
 
         <section id="contact" className="section contact-section">
           <div className="glass-box">
-            <h2>Build the Academy With Intention</h2>
+            <h2>Build Refine &amp; Rise With Intention</h2>
             <p>
               This first version is ready to expand with more lessons, facilitator guides, video scripts,
               workbook exports, user progress, and eventually AI coaching once the foundation is mature.
@@ -347,7 +340,7 @@ export function App() {
                 workbooks, and lesson scripts for video production.
               </p>
             </div>
-            <a href="mailto:Liveaustellarlife@gmail.com?subject=AU-STELLAR LIFE Academy Inquiry" className="contact-button">
+            <a href="mailto:Liveaustellarlife@gmail.com?subject=Refine%20%26%20Rise%20Inquiry" className="contact-button">
               Contact AU-STELLAR LIFE
             </a>
           </div>
@@ -355,17 +348,18 @@ export function App() {
 
         <section id="membership" className="section academy-section">
           <div className="overlay membership-intro">
-            <p className="eyebrow">{academyProgram.slogan}</p>
-            <h2>{academyProgram.brand}</h2>
-            <h2>{academyProgram.tagline}</h2>
-            <p>{academyProgram.promise}</p>
-            <p className="academy-lock">Academy lessons, assessments, exercises, and training resources are available only to enrolled members.</p>
+            <h2>REFINE &amp; RISE</h2>
+            <p className="program-subheading">Personal Growth &amp; Relationship Programs</p>
+            <p className="program-tagline">Refine who you are. Rise into the life you want to build.</p>
+            <p>Explore AU-STELLAR INDIVIDUAL and AU-STELLAR RELATIONSHIP—programs designed to help you understand yourself, change the patterns holding you back, and put what you learn into practice.</p>
+            <a href="#programs" className="primary-button">Explore the Programs</a>
+            <p className="academy-lock">Program lessons, assessments, exercises, and training resources are available only to enrolled members.</p>
           </div>
 
-          <div className="membership-paths">
+          <div id="programs" className="membership-paths">
             <div className="membership-path">
               <p className="eyebrow">Choose Your Level</p>
-              <h2>One Academy. Three Cumulative Tiers.</h2>
+              <h2>Three Cumulative Membership Tiers</h2>
               <p>Every higher tier includes the training and member access from all tiers below it.</p>
               <div className="tier-grid">
                 {trainingTiers.map((tier) => (

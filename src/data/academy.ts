@@ -1,7 +1,7 @@
 import type { AcademyProgram } from '../types/academy'
 
 export const academyProgram: AcademyProgram = {
-  brand: 'AU-STELLAR LIFE Academy',
+  brand: 'Refine & Rise Programs',
   tagline: 'The Pursuit of Human Excellence',
   slogan: 'Refine. Strive. Live. Thrive.',
   disciplines: ['Psychology', 'Philosophy', 'Science', 'Leadership', 'Relationships', 'Purpose'],
