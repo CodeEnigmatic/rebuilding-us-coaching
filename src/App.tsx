@@ -308,7 +308,7 @@ export function App() {
               </p>
               <a
                 className="youtube-button"
-                href="https://www.youtube.com/@live-au-stellar-life"
+                href="https://www.youtube.com/@Live-Au-stellar-life"
                 target="_blank"
                 rel="noopener noreferrer"
               >
