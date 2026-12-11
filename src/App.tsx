@@ -290,9 +290,18 @@ export function App() {
                 View on Amazon
               </a>
             </div>
-            <div className="book-image">
+            <div className="book-media">
               {/* TODO: Replace or redesign this cover image when the Refine & Rise edition is ready. */}
-              <img src={bookCover} alt="Rebuilding Us book cover" />
+              <img className="book-image" src={bookCover} alt="Rebuilding Us book cover" />
+              <div className="book-video">
+                <iframe
+                  src="https://www.youtube.com/embed/QZBstkLIVaM"
+                  title="Rebuilding Us book video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
             </div>
           </div>
         </section>
