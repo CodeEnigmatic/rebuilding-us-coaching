@@ -30,3 +30,40 @@
 .blog-back {
   color: #f5d27a;
 }
+
+.blog-editor, .blog-editor label {
+  display: grid;
+  gap: 0.75rem;
+  text-align: left;
+  max-width: 68ch;
+  margin: auto;
+  width: 100%;
+  min-width: 0;
+}
+
+.blog-editor input, .blog-editor textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.85rem;
+  background: #151515;
+  border: 1px solid #ac9360;
+  border-radius: 8px;
+  color: white;
+  font: inherit;
+  line-height: 1.5;
+}
+
+.blog-editor div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.blog-posts {
+  overflow-wrap: anywhere;
+}
+
+.blog-posts p {
+  white-space: pre-wrap;
+}

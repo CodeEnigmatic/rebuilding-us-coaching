@@ -9,6 +9,12 @@ export type SupportRequestStatus = 'new' | 'reviewed' | 'closed'
 export type Database = {
   public: {
     Tables: {
+      blog_posts: {
+        Row: { id: string; topic: string; title: string; body: string; created_at: string }
+        Insert: { topic: string; title: string; body: string }
+        Update: { topic?: string; title?: string; body?: string }
+        Relationships: []
+      }
       profiles: {
         Row: {
           user_id: string
