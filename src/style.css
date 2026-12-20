@@ -1025,6 +1025,17 @@ html {
   content: '✓ ';
 }
 
+.tier-enrollment {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+}
+
+.tier-price strong {
+  color: #f5d27a;
+  font-size: 1.45rem;
+}
+
 .tier-button:disabled {
   border: 0;
   opacity: 0.7;

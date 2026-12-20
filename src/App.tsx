@@ -47,6 +47,7 @@ const trainingTiers = [
     id: 'individual-membership',
     level: 'Tier 1',
     name: 'Individual',
+    monthlyPrice: '$200',
     access: ['AU-STELLAR INDIVIDUAL™'],
     description: 'Refine yourself through identity, mindset, discipline, emotional intelligence, purpose, and personal leadership.',
   },
@@ -54,15 +55,16 @@ const trainingTiers = [
     id: 'relationship-membership',
     level: 'Tier 2',
     name: 'Relationship',
+    monthlyPrice: '$350',
     access: ['Everything in Tier 1', 'AU-STELLAR RELATIONSHIP™'],
     description: 'Build communication, trust, connection, respect, growth, and lasting commitment.',
   },
   {
     id: 'community-membership',
-    level: 'Tier 3',
+    level: 'Free access',
     name: 'Community',
-    access: ['Everything in Tiers 1 and 2', 'AU-STELLAR Community'],
-    description: 'Strengthen leadership, education, collaboration, organizations, innovation, and community culture.',
+    access: ['Community activities', 'MTMNM networking preview'],
+    description: 'Explore free resources for building skills and sharing them with others.',
   },
 ]
 
@@ -368,8 +370,8 @@ export function App() {
           <div id="programs" className="membership-paths">
             <div className="membership-path">
               <p className="eyebrow">Choose Your Level</p>
-              <h2>Three Cumulative Membership Tiers</h2>
-              <p>Every higher tier includes the training and member access from all tiers below it.</p>
+              <h2>Training &amp; Community</h2>
+              <p>Tier 2 includes Tier 1 training. Community resources are open to everyone.</p>
               <div className="tier-grid">
                 {trainingTiers.map((tier) => (
                   <article id={tier.id} className="tier-card" key={tier.name}>
@@ -379,9 +381,20 @@ export function App() {
                     <ul className="tier-access">
                       {tier.access.map((item) => <li key={item}>{item}</li>)}
                     </ul>
-                    <button className="primary-button tier-button" type="button" disabled>
-                      Pricing Coming Soon
-                    </button>
+                    {tier.monthlyPrice ? (
+                      <div className="tier-enrollment">
+                        <div className="tier-price"><strong>{tier.monthlyPrice}</strong> / month</div>
+                        <a
+                          className="primary-button"
+                          href={`mailto:Liveaustellarlife@gmail.com?subject=${encodeURIComponent(`Refine & Rise — ${tier.name} enrollment request`)}`}
+                          aria-label={`Request enrollment by email for ${tier.name}`}
+                        >
+                          Request Enrollment by Email
+                        </a>
+                      </div>
+                    ) : (
+                      <a className="primary-button" href="#community">Explore Community</a>
+                    )}
                   </article>
                 ))}
               </div>
