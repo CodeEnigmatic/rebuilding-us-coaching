@@ -1,0 +1,45 @@
+#blog, #contact {
+  scroll-margin-top: 8rem;
+}
+
+.blog-posts {
+  margin: 2rem auto;
+  max-width: 68ch;
+  text-align: left;
+}
+
+.blog-posts article {
+  padding: 1.6rem 0;
+  border-top: 1px solid rgb(245 210 122 / 35%);
+}
+
+.blog-posts article > span {
+  color: #f5d27a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.blog-posts h3 {
+  margin: 0.5rem 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  line-height: 1.25;
+}
+
+.blog-posts summary {
+  width: fit-content;
+  padding: 0.4rem 0;
+  cursor: pointer;
+  color: #f5d27a;
+  font-weight: 700;
+}
+
+.blog-posts summary:hover {
+  text-decoration: underline;
+}
+
+.blog-posts details[open] summary span:first-child,
+.blog-posts details:not([open]) summary span:last-child {
+  display: none;
+}

@@ -1,3 +1,4 @@
+import { Blog } from './components/Blog'
 import { useState } from 'react'
 import hero from './assets/austellarlife.jpg'
 import identityImage from './assets/austellar-identity.jpg'
@@ -77,6 +78,7 @@ const navItems = [
   { label: 'Merch', href: '#merch' },
   { label: 'Book', href: '#book' },
   { label: 'Watch', href: '#youtube' },
+  { label: 'Blog', href: '#blog' },
   { label: 'Contact', href: '#contact' },
   { label: 'Refine & Rise', href: '#membership' },
   { label: 'Client Portal', href: '/?portal=login' },
@@ -338,24 +340,7 @@ export function App() {
           </div>
         </section>
 
-        <section id="contact" className="section contact-section">
-          <div className="glass-box">
-            <h2>Build Refine &amp; Rise With Intention</h2>
-            <p>
-              This first version is ready to expand with more lessons, facilitator guides, video scripts,
-              workbook exports, user progress, and eventually AI coaching once the foundation is mature.
-            </p>
-            <div className="contact-highlight">
-              <p>
-                Next content areas can include facilitator notes, certification rubrics, downloadable
-                workbooks, and lesson scripts for video production.
-              </p>
-            </div>
-            <a href="mailto:Liveaustellarlife@gmail.com?subject=Refine%20%26%20Rise%20Inquiry" className="contact-button">
-              Contact AU-STELLAR LIFE
-            </a>
-          </div>
-        </section>
+        <Blog />
 
         <section id="membership" className="section academy-section">
           <div className="overlay membership-intro">
