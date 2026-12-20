@@ -1,3 +1,4 @@
+import background from '../assets/aulogo.jpg'
 import './blog.css'
 
 const posts = [
@@ -39,23 +40,33 @@ export function Blog() {
       <div className="glass-box">
         <p className="eyebrow">AU-STELLAR LIFE Blog</p>
         <h2 id="blog-title">Build, Refine &amp; Rise With Intention</h2>
-        <div className="blog-posts">
-          {posts.map(post => (
-            <article key={post.title}>
-              <span>{post.topic}</span>
-              <h3>{post.title}</h3>
-              <p>{post.intro}</p>
-              <details>
-                <summary><span>Read more</span><span>Show less</span></summary>
-                {post.paragraphs.map(text => <p key={text}>{text}</p>)}
-              </details>
-            </article>
-          ))}
-        </div>
-        <a id="contact" href="mailto:Liveaustellarlife@gmail.com?subject=Refine%20%26%20Rise%20Inquiry" className="contact-button">
-          Contact AU-STELLAR LIFE
-        </a>
+        <p>Explore small ways to keep promises to yourself, listen to someone you love, and show up for your community.</p>
+        <a href="?page=blog" className="primary-button">Read the Blog</a>
       </div>
     </section>
+  )
+}
+
+export function BlogPage() {
+  return (
+    <main className="page-shell" style={{ backgroundImage: `url(${background})` }}>
+      <div className="section">
+        <div className="glass-box">
+          <a className="blog-back" href="./#blog">← Back to AU-STELLAR LIFE</a>
+          <h1>Build, Refine &amp; Rise With Intention</h1>
+          <div className="blog-posts">
+            {posts.map(post => (
+              <article key={post.title}>
+                <span>{post.topic}</span>
+                <h2>{post.title}</h2>
+                <p>{post.intro}</p>
+                {post.paragraphs.map(text => <p key={text}>{text}</p>)}
+              </article>
+            ))}
+          </div>
+          <a className="primary-button" href="./#blog">Back to AU-STELLAR LIFE</a>
+        </div>
+      </div>
+    </main>
   )
 }

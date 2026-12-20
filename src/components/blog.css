@@ -1,4 +1,4 @@
-#blog, #contact {
+#blog {
   scroll-margin-top: 8rem;
 }
 
@@ -21,25 +21,12 @@
   text-transform: uppercase;
 }
 
-.blog-posts h3 {
+.section .blog-posts h2 {
   margin: 0.5rem 0;
   font-size: clamp(1.35rem, 3vw, 1.8rem);
   line-height: 1.25;
 }
 
-.blog-posts summary {
-  width: fit-content;
-  padding: 0.4rem 0;
-  cursor: pointer;
+.blog-back {
   color: #f5d27a;
-  font-weight: 700;
-}
-
-.blog-posts summary:hover {
-  text-decoration: underline;
-}
-
-.blog-posts details[open] summary span:first-child,
-.blog-posts details:not([open]) summary span:last-child {
-  display: none;
 }

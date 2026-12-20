@@ -79,7 +79,7 @@ const navItems = [
   { label: 'Book', href: '#book' },
   { label: 'Watch', href: '#youtube' },
   { label: 'Blog', href: '#blog' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Contact', href: 'mailto:Liveaustellarlife@gmail.com?subject=Refine%20%26%20Rise%20Inquiry' },
   { label: 'Refine & Rise', href: '#membership' },
   { label: 'Client Portal', href: '/?portal=login' },
 ]
